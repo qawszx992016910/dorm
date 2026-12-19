@@ -1,0 +1,12 @@
+# secrets
+.env
+secrets/
+*service_account*.json
+# runtime data
+data/
+logs/
+logs_*.txt
+# python
+__pycache__/
+*.pyc
+.venv/
